@@ -1,0 +1,92 @@
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,sans-serif;
+  background:#fdf8f6;
+  color:#5c3a3d;
+}
+
+.centered{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.card{
+  background:white;
+  padding:40px;
+  border-radius:30px;
+  box-shadow:0 20px 40px rgba(183,110,121,0.2);
+  text-align:center;
+}
+
+h1,h2{
+  color:#b76e79;
+}
+
+input{
+  display:block;
+  margin:10px auto;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  width:80%;
+}
+
+button{
+  background:#b76e79;
+  color:white;
+  border:none;
+  padding:12px 20px;
+  border-radius:20px;
+  margin:10px;
+}
+
+header{
+  text-align:center;
+  padding:10px;
+}
+
+.view{
+  padding:20px;
+  text-align:center;
+}
+
+.phase{
+  margin-top:10px;
+  font-weight:600;
+}
+
+.bottom-nav{
+  position:fixed;
+  bottom:0;
+  width:100%;
+  display:flex;
+  justify-content:space-around;
+  background:white;
+  padding:10px 0;
+  box-shadow:0 -5px 15px rgba(0,0,0,0.05);
+}
+
+.bottom-nav button{
+  background:none;
+  color:#b76e79;
+  font-weight:600;
+}
+
+#calendar{
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:5px;
+}
+
+.day{
+  padding:10px;
+  border-radius:8px;
+  background:#f7d1d5;
+}
+
+.period{
+  background:#b76e79;
+  color:white;
+}
